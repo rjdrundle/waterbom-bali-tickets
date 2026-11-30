@@ -88,3 +88,16 @@
 2. Jetstar "Bali for kids: best things to do" — https://www.jetstar.com/nz/en/inspiration/articles/indonesia-best-of-bali-for-kids — Draft (low odds, large brand): "Hi, we maintain an up-to-date Waterbom ticket and package breakdown (waterbombalitickets.com/packages) that could complement your Bali-for-kids guide."
 3. The Smart Local — Bali family things to do — https://thesmartlocal.com/read/things-to-do-in-bali-family/amp/ — Draft: "Hi, enjoyed your Bali family guide. Our Waterbom visit-planning page (waterbombalitickets.com/plan-your-visit) covers practical questions for parents and might suit a link if you update the Waterbom section."
 (Search results mostly dated 2018–2022 articles; check each is still maintained before sending. Earlier targets from 10-19 to 11-16 remain open.)
+
+## 2026-11-30
+**Checked:** live fetch again NOT possible (root, /robots.txt, /sitemap.xml, /llms.txt, /pricing.md, /tickets all return no connection from the routine's egress). Repo unchanged since the 11-23 audit (only the log commit). Repo audit: 13 pages — titles 41–57 chars, descriptions 98–153, one H1 each, all JSON-LD parses; `node --check api/*.js` clean. sitemap lastmod (2026-11-20 / 2026-10-18) and llms.txt/pricing.md "Last updated" 2026-11-20 still match the last repo changes. Live 404s/external links unverified.
+
+**Fixed/deployed:** nothing (no clear bugs).
+
+**Still-open flags (not changed):** Sunset Pass $75.51/$60 under review; zero-price cabana/group feed rows; Reviews meta description short (98 chars, content call). Reminder: bump sitemap/llms/pricing dates whenever pages change.
+
+**Backlink / outreach drafts (not sent):**
+1. Klook "fun water parks Bali" — https://www.klook.com/en-AU/blog/fun-water-parks-bali/ — Draft: "Hi, your Bali water parks roundup is handy. We run waterbombalitickets.com, an independent Waterbom reseller with a plain price table and promo comparison; happy to be a reference if you update the Waterbom section." (Low odds: Klook sells tickets itself.)
+2. Jetstar "What to expect from a visit to Waterbom park in Bali" — https://jetstar.com/lk/en/inspiration/articles/indonesia-experience-waterbom-park-bali — Draft: "Hi, nice Waterbom visit guide. Our visit-planning page (waterbombalitickets.com/plan-your-visit) covers hours, what to bring and ticket options and could complement it for readers." (Low odds, large brand.)
+3. Finns Beach Club "5 best water parks in Bali" — https://finnsbeachclub.com/guides/bali-waterpark — Draft: "Hi, we liked your Bali waterpark guide. waterbombalitickets.com/tickets keeps a current Waterbom price table that readers booking ahead may find useful."
+(Search results are mostly booking/aggregator pages; earlier targets from 10-19 to 11-23 remain open.)
