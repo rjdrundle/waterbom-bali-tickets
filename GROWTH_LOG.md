@@ -101,3 +101,18 @@
 2. Jetstar "What to expect from a visit to Waterbom park in Bali" — https://jetstar.com/lk/en/inspiration/articles/indonesia-experience-waterbom-park-bali — Draft: "Hi, nice Waterbom visit guide. Our visit-planning page (waterbombalitickets.com/plan-your-visit) covers hours, what to bring and ticket options and could complement it for readers." (Low odds, large brand.)
 3. Finns Beach Club "5 best water parks in Bali" — https://finnsbeachclub.com/guides/bali-waterpark — Draft: "Hi, we liked your Bali waterpark guide. waterbombalitickets.com/tickets keeps a current Waterbom price table that readers booking ahead may find useful."
 (Search results are mostly booking/aggregator pages; earlier targets from 10-19 to 11-23 remain open.)
+
+## 2026-12-07
+**Checked:** live fetch again NOT possible (root, /robots.txt, /sitemap.xml, /llms.txt, /pricing.md, /tickets all return no connection from the routine's egress). Repo unchanged since the 11-23 audit (only log commits). Repo audit: 13 pages — titles 41–59 chars, descriptions 98–153, one H1 each; `node --check api/*.js` clean. sitemap lastmod (2026-11-20 / 2026-10-18) and llms.txt/pricing.md "Last updated" 2026-11-20 still match last repo changes. Live 404s/external links unverified.
+
+**Fixed/deployed:** nothing (no clear bugs).
+
+**Still-open flags (not changed):** Sunset Pass $75.51/$60 under review; zero-price cabana/group feed rows; Reviews meta description short (98 chars, content call); About page title is 59 chars (at the ~60 limit, fine).
+
+**Market note (not acted on):** third-party listings show adult single-day ~IDR 535,000 (~US$35) / child IDR 385,000 (~US$25) (Tourscanner) — differs from the site's $36/$28 intl; reseller currency rates vary, but worth a human sanity check against the TravelDesk widget.
+
+**Backlink / outreach drafts (not sent):**
+1. The Honey Combers Waterbom page — https://thehoneycombers.com/bali/waterbom-bali/ — Draft: "Hi, your Waterbom guide is a go-to for visitors. We run waterbombalitickets.com, an independent reseller with a plain price table and visit-planning page; if you refresh the ticket section it may be a handy reference."
+2. PickYourTrail best water parks in Bali — https://pickyourtrail.com/best-water-parks-in-bali — Draft: "Hi, nice water park roundup. waterbombalitickets.com/tickets keeps current Waterbom pricing and packages that readers booking ahead may find useful; happy to be considered."
+3. Finns Beach Club best water parks — https://finnsbeachclub.com/guides/best-water-parks-bali/ — Draft: "Hi, we liked your Bali water parks guide. Our visit-planning page (waterbombalitickets.com/plan-your-visit) covers hours and what to bring and could complement it." (Guide says Circus Waterpark is closed; check freshness.)
+(Earlier targets from 10-19 to 11-30 remain open.)
