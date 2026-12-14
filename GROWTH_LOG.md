@@ -116,3 +116,18 @@
 2. PickYourTrail best water parks in Bali — https://pickyourtrail.com/best-water-parks-in-bali — Draft: "Hi, nice water park roundup. waterbombalitickets.com/tickets keeps current Waterbom pricing and packages that readers booking ahead may find useful; happy to be considered."
 3. Finns Beach Club best water parks — https://finnsbeachclub.com/guides/best-water-parks-bali/ — Draft: "Hi, we liked your Bali water parks guide. Our visit-planning page (waterbombalitickets.com/plan-your-visit) covers hours and what to bring and could complement it." (Guide says Circus Waterpark is closed; check freshness.)
 (Earlier targets from 10-19 to 11-30 remain open.)
+
+## 2026-12-14
+**Checked:** live fetch again NOT possible (root, /robots.txt, /sitemap.xml, /llms.txt, /pricing.md, /tickets all blocked by the routine's proxy: "network settings don't allow this host"). Repo unchanged since 11-23 (only log commits). Repo audit: 13 pages — titles 41–59 chars, descriptions 98–153, one H1 each; `node --check api/contact.js` clean; sitemap lastmod (2026-11-20 / 2026-10-18) and llms.txt/pricing.md "Last updated" 2026-11-20 still match last repo changes. Live 404s/external links unverified. (Action for human: add www.waterbombalitickets.com to this routine environment's allowed hosts if live checks are wanted.)
+
+**Fixed/deployed:** nothing (no clear bugs).
+
+**Still-open flags (not changed):** Sunset Pass $75.51/$60 under review; zero-price cabana/group feed rows; Reviews meta description short (98 chars, content call).
+
+**Market note (not acted on):** third-party guides this week quote adult single-day anywhere from IDR ~495,000 to 650,000 and child IDR ~421,000–520,000; sources disagree, so no action — just confirm the TravelDesk widget prices are current.
+
+**Backlink / outreach drafts (not sent):**
+1. Bali Holiday Secrets — https://www.baliholidaysecrets.com/waterbom-bali/ — Draft: "Hi, your Waterbom review is useful for planning. We run waterbombalitickets.com, an independent reseller with a plain price table and promo comparison; if you update the ticket section it may be a handy reference."
+2. Little Passport Crew — https://littlepassportcrew.com/things-to-do-bali-with-kids/ — Draft: "Hi, enjoyed your Bali-with-kids guide. Our visit-planning page (waterbombalitickets.com/plan-your-visit) covers practical family questions for Waterbom and could complement your write-up."
+3. Kelana by Kayla — https://www.kelanabykayla.com/things-to-do-in-bali-with-kids/ — Draft: "Hi, great family guide. waterbombalitickets.com/packages compares current Waterbom ticket options for families; happy to be considered if you refresh the Waterbom entry."
+(Check each is still maintained before sending; earlier targets from 10-19 to 12-07 remain open.)
