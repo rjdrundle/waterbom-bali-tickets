@@ -131,3 +131,18 @@
 2. Little Passport Crew — https://littlepassportcrew.com/things-to-do-bali-with-kids/ — Draft: "Hi, enjoyed your Bali-with-kids guide. Our visit-planning page (waterbombalitickets.com/plan-your-visit) covers practical family questions for Waterbom and could complement your write-up."
 3. Kelana by Kayla — https://www.kelanabykayla.com/things-to-do-in-bali-with-kids/ — Draft: "Hi, great family guide. waterbombalitickets.com/packages compares current Waterbom ticket options for families; happy to be considered if you refresh the Waterbom entry."
 (Check each is still maintained before sending; earlier targets from 10-19 to 12-07 remain open.)
+
+## 2026-12-21
+**Checked:** live fetch again NOT possible (root, /robots.txt, /sitemap.xml, /llms.txt, /pricing.md, /tickets all rejected by the routine's proxy, HTTP 403 "network settings don't allow this host"). Repo unchanged since 11-23 (only log commits). Repo audit: 13 pages — titles 41–59 chars, descriptions 98–153, one H1 each, all JSON-LD parses; `node --check api/*.js` clean. sitemap lastmod (2026-11-20 / 2026-10-18) and llms.txt/pricing.md "Last updated" 2026-11-20 still match last repo changes. Live 404s/external links unverified. (Action for human, repeated: add www.waterbombalitickets.com to this routine environment's allowed hosts if live checks are wanted.)
+
+**Fixed/deployed:** nothing (no clear bugs).
+
+**Still-open flags (not changed):** Sunset Pass $75.51/$60 under review; zero-price cabana/group feed rows; Reviews meta description short (98 chars, content call).
+
+**Market note (not acted on):** one 2026 guide quotes adult single-day IDR 630,000 / child IDR 495,000 and a 2+2 family pass IDR 2,200,000; third-party figures keep varying, so just confirm the TravelDesk widget prices are current.
+
+**Backlink / outreach drafts (not sent):**
+1. Qantas Travel Insider Waterbom page — https://qantas.com/travelinsider/en/explore/asia/indonesia/bali/waterbom-bali.html — Draft: "Hi, your Waterbom guide is a helpful overview. We run waterbombalitickets.com, an independent reseller with a plain price table and visit-planning page; if you refresh the ticket details it may be a handy reference." (Low odds, large brand.)
+2. Lonely Planet "How to explore Bali with kids" — https://www.lonelyplanet.com/articles/bali-indonesia-with-kids — Draft: "Hi, great family guide. Our Waterbom visit-planning page (waterbombalitickets.com/plan-your-visit) covers practical questions for parents and could complement it." (Low odds.)
+3. Trans Studio Bali "Bali amusement parks for families 2026" — https://www.transstudiobali.com/en/news/294/bali-amusement-parks-for-families-complete-guide-2026 — Draft: "Hi, nice 2026 family parks guide. waterbombalitickets.com/packages compares current Waterbom ticket options and could be a useful link for the water park section." (Competitor-adjacent; check fit.)
+(Earlier targets from 10-19 to 12-14 remain open; check each is still maintained before sending.)
