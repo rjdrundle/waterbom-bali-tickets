@@ -146,3 +146,18 @@
 2. Lonely Planet "How to explore Bali with kids" — https://www.lonelyplanet.com/articles/bali-indonesia-with-kids — Draft: "Hi, great family guide. Our Waterbom visit-planning page (waterbombalitickets.com/plan-your-visit) covers practical questions for parents and could complement it." (Low odds.)
 3. Trans Studio Bali "Bali amusement parks for families 2026" — https://www.transstudiobali.com/en/news/294/bali-amusement-parks-for-families-complete-guide-2026 — Draft: "Hi, nice 2026 family parks guide. waterbombalitickets.com/packages compares current Waterbom ticket options and could be a useful link for the water park section." (Competitor-adjacent; check fit.)
 (Earlier targets from 10-19 to 12-14 remain open; check each is still maintained before sending.)
+
+## 2026-12-28
+**Checked:** live fetch again NOT possible (root, /robots.txt, /sitemap.xml, /llms.txt, /pricing.md, /tickets all rejected by the routine's proxy, HTTP 403 "network settings don't allow this host"). Repo unchanged since 11-23 apart from log commits and the gsc-long-queries skill (12-25; no page changes). sitemap lastmod (2026-11-20 / 2026-10-18) and llms.txt/pricing.md "Last updated" 2026-11-20 still match last page changes. Live 404s/external links unverified. (Action for human, repeated: add www.waterbombalitickets.com to this routine environment's allowed hosts if live checks are wanted.)
+
+**Fixed/deployed:** nothing (no clear bugs).
+
+**Still-open flags (not changed):** Sunset Pass $75.51/$60 under review; zero-price cabana/group feed rows; Reviews meta description short (98 chars, content call).
+
+**Market note (not acted on):** a 2026 guide quotes Waterbom adult Single Day Pass at IDR 630,000, open 9am-6pm; confirm TravelDesk widget prices are current.
+
+**Backlink / outreach drafts (not sent):**
+1. Honeykids Asia "Bali with kids things to do" — https://honeykidsasia.com/bali-with-kids-things-to-do/ — Draft: "Hi, your Bali-with-kids guide was helpful. We run waterbombalitickets.com, an independent Waterbom ticket reseller with a plain price table and a visit-planning page (/plan-your-visit); happy to be a reference if you update the Waterbom section."
+2. Alike.io "Splash Water Park Bali vs Waterbom Bali" — https://alike.io/blog/splash-water-park-bali-vs-waterbom-bali — Draft: "Hi, nice Splash vs Waterbom comparison. waterbombalitickets.com/packages compares current Waterbom ticket options and could be a useful link for readers deciding between the parks."
+3. The Bali Pulse "Bali attractions ranked" — https://thebalipulse.pages.dev/guides/bali-attractions-ranked — Draft: "Hi, enjoyed your attractions ranking. Our Waterbom visit-planning page (waterbombalitickets.com/plan-your-visit) covers hours and what to bring and could complement your Waterbom entry." (Small site; check fit.)
+(Earlier targets from 10-19 to 12-21 remain open; check each is still maintained before sending.)
