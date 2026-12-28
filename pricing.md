@@ -114,7 +114,7 @@ Last updated: 2026-11-20. Prices are subject to change; final price is confirmed
 
 - Opening hours: 9:00 AM – 6:00 PM daily, closed Nyepi
 - Location: Jl. Kartika Plaza, Kuta, Badung, Bali 80361, Indonesia
-- Tickets are non-refundable; date changes may be possible before visit
+- All sales are final: tickets are non-refundable and non-cancellable, with no exchanges or date changes
 - Indonesian resident rates require valid KTP or KITAS at gate
 - Children ages 2–11 require a child ticket; infants under 2 are free
 
