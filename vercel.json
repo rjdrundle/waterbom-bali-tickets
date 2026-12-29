@@ -16,6 +16,7 @@
     { "source": "/Guides.dc.html", "destination": "/guides", "statusCode": 308 },
     { "source": "/Contact.dc.html", "destination": "/contact", "statusCode": 308 },
     { "source": "/Terms.dc.html", "destination": "/terms", "statusCode": 308 },
+    { "source": "/Waterbom Bali With Kids.dc.html", "destination": "/waterbom-bali-with-kids", "statusCode": 308 },
     { "source": "/:path*.dc.html", "destination": "/", "statusCode": 308 },
     { "source": "/GROWTH_LOG.md", "destination": "/", "statusCode": 308 },
     { "source": "/GSC-GROWTH.md", "destination": "/", "statusCode": 308 },
@@ -34,6 +35,7 @@
     { "source": "/reviews", "destination": "/Reviews.dc.html" },
     { "source": "/faq", "destination": "/FAQ.dc.html" },
     { "source": "/guides", "destination": "/Guides.dc.html" },
+    { "source": "/waterbom-bali-with-kids", "destination": "/Waterbom Bali With Kids.dc.html" },
     { "source": "/contact", "destination": "/Contact.dc.html" },
     { "source": "/terms", "destination": "/Terms.dc.html" }
   ],
